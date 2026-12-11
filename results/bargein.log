@@ -1,0 +1,65 @@
+[0] Wait, stop.                        client 69.5 ms  detect 81.5  cancel 81.6  gen-stop 92.4  ack 92.3  late 0  next='Wait'
+[1] Hold on a second.                  client 403.8 ms  detect 69.7  cancel 69.8  gen-stop -441.9  ack 73.1  late 0  next='Hold on a second'
+[2] Actually, never mind.              client 89.3 ms  detect 81.1  cancel 81.4  gen-stop -1834.6  ack 91.9  late 0  next='Actually, never mind'
+[3] Sorry, can I ask something else?   client 217.8 ms  detect 80.6  cancel 80.8  gen-stop 100.9  ack 100.4  late 0  next='Sorry, can I ask something else?'
+[4] Wait, stop.                        client 70.3 ms  detect 66.7  cancel 66.9  gen-stop 87.3  ack 87.0  late 0  next='Wait'
+[5] Hold on a second.                  client 157.3 ms  detect 72.6  cancel 72.8  gen-stop -2187.2  ack 90.4  late 0  next='Hold on a second'
+[6] Actually, never mind.              client 80.2 ms  detect 72.4  cancel 72.7  gen-stop 95.3  ack 94.0  late 0  next='Actually, never mind'
+[7] Sorry, can I ask something else?   client 192.8 ms  detect 70.4  cancel 70.6  gen-stop 84.8  ack 86.7  late 0  next='Sorry, can I ask something else'
+[8] Wait, stop.                        client 69.9 ms  detect 77.3  cancel 77.5  gen-stop 95.9  ack 95.9  late 0  next='Wait'
+[9] Hold on a second.                  client 142.2 ms  detect 73.6  cancel 73.8  gen-stop 76.2  ack 76.0  late 0  next='Hold on a second'
+[10] Actually, never mind.              client 88.0 ms  detect 73.4  cancel 73.5  gen-stop 85.5  ack 85.5  late 0  next='Actually, never mind'
+[11] Sorry, can I ask something else?   client 205.6 ms  detect 73.8  cancel 74.2  gen-stop -2136.5  ack 78.7  late 0  next='Sorry'
+{
+  "trials": 12,
+  "client_interrupt_ms": {
+    "n": 12,
+    "mean": 148.9,
+    "p50": 115.8,
+    "p90": 216.6,
+    "p95": 301.5,
+    "max": 403.8,
+    "under_150ms": 0.583
+  },
+  "detect_ms": {
+    "n": 12,
+    "mean": 74.4,
+    "p50": 73.5,
+    "p90": 81.0,
+    "p95": 81.3,
+    "max": 81.5,
+    "under_150ms": 1.0
+  },
+  "cancel_ms": {
+    "n": 12,
+    "mean": 74.6,
+    "p50": 73.6,
+    "p90": 81.3,
+    "p95": 81.5,
+    "max": 81.6,
+    "under_150ms": 1.0
+  },
+  "generation_stopped_ms": {
+    "n": 12,
+    "mean": -490.2,
+    "p50": 85.2,
+    "p90": 95.8,
+    "p95": 98.2,
+    "max": 100.9,
+    "under_150ms": 1.0
+  },
+  "client_stop_ms": {
+    "n": 12,
+    "mean": 87.7,
+    "p50": 88.7,
+    "p90": 95.7,
+    "p95": 97.9,
+    "max": 100.4,
+    "under_150ms": 1.0
+  },
+  "late_packets_total": 0,
+  "generating_at_interrupt": 8,
+  "interjection_transcribed": 12,
+  "echo": []
+}
+wrote /Users/mahathinakka/Desktop/voice_agent/results/bargein.json

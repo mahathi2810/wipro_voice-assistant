@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iris · real-time multimodal voice agent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="dot"></span> Iris <small>real-time multimodal voice agent</small></div>
+    <div class="pills">
+      <span id="conn" class="pill off">offline</span>
+      <span id="state" class="pill">idle</span>
+      <span id="rtt" class="pill subtle">rtt —</span>
+    </div>
+    <div class="actions">
+      <label class="toggle"><input type="checkbox" id="camToggle" checked> camera</label>
+      <button id="resetBtn" class="ghost" title="Forget the conversation">Reset</button>
+      <button id="startBtn">Start</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="col left">
+      <div class="video-wrap">
+        <video id="cam" autoplay playsinline muted></video>
+        <div id="camPlaceholder" class="placeholder">Press <b>Start</b> and allow camera + microphone.</div>
+        <div class="overlay top"><span id="fpsBadge" class="badge">— fps</span><span id="keepBadge" class="badge">— kept</span></div>
+        <div class="overlay bottom"><div class="meter"><div id="micLevel"></div></div><div class="meter vad"><div id="vadLevel"></div></div></div>
+      </div>
+      <h3>Visual memory <small>keyframes the models actually see</small></h3>
+      <div id="keyframes" class="strip"></div>
+    </section>
+
+    <section class="col center">
+      <div id="chat" class="chat">
+        <div class="hint">Talk naturally. Hold something up to the camera and ask about it.
+          Interrupt any time - the agent stops mid-sentence.</div>
+      </div>
+      <form id="textForm" class="text-form">
+        <input id="textInput" placeholder="…or type a message" autocomplete="off">
+      </form>
+    </section>
+
+    <section class="col right">
+      <div class="card">
+        <h3>Last turn</h3>
+        <div class="kpi"><span id="ttfab" class="big">—</span><span class="unit">ms to first audio</span></div>
+        <div id="timeline" class="timeline"></div>
+        <div id="breakdown" class="breakdown"></div>
+      </div>
+      <div class="card">
+        <h3>Session</h3>
+        <table class="kv" id="sessionTable"></table>
+      </div>
+      <div class="card">
+        <h3>Vision filter</h3>
+        <table class="kv" id="visionTable"></table>
+      </div>
+      <div class="card">
+        <h3>Engines</h3>
+        <table class="kv" id="engineTable"></table>
+      </div>
+    </section>
+  </main>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

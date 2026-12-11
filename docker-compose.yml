@@ -1,0 +1,52 @@
+# docker compose up --build   ->  http://localhost:8000
+#
+# Containers on macOS cannot use the Apple GPU, so Ollama runs on CPU here and
+# the latency numbers in results/summary.md (measured natively with Metal) will not be
+# reached. On a Linux host with an NVIDIA GPU, uncomment the `deploy` block.
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama:/root/.ollama
+    environment:
+      OLLAMA_KEEP_ALIVE: 30m
+      OLLAMA_MAX_LOADED_MODELS: "2"
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_FLASH_ATTENTION: "1"
+      LLAMA_ARG_CACHE_RAM: "0"
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      retries: 30
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices: [{ driver: nvidia, count: 1, capabilities: [gpu] }]
+
+  ollama-pull:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama: { condition: service_healthy }
+    environment:
+      OLLAMA_HOST: ollama:11434
+    entrypoint: ["sh", "-c", "ollama pull ${LLM_MODEL:-qwen2.5:1.5b} && ollama pull ${VISION_MODEL:-moondream}"]
+    restart: "no"
+
+  vagent:
+    build: .
+    depends_on:
+      ollama-pull: { condition: service_completed_successfully }
+    ports:
+      - "8000:8000"
+    environment:
+      LLM_BACKEND: ${LLM_BACKEND:-ollama}
+      LLM_MODEL: ${LLM_MODEL:-qwen2.5:1.5b}
+      LLM_BASE_URL: http://ollama:11434
+      VISION_MODEL: ${VISION_MODEL:-moondream}
+      VISION_BASE_URL: http://ollama:11434
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - ./runs:/app/runs
+
+volumes:
+  ollama:

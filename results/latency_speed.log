@@ -1,0 +1,129 @@
+[  1] vis_ball       fresh    ttfab 575.9 ms  answer 1608.5  ok=False  | 'Hmm, let me see. The ball in his hand is blue.'
+[  2] chat_focus              ttfab 722.5 ms  answer 704.4  ok=None  | 'One good way to stay focused while studying is to create a dedicated s'
+[  3] vis_shape      fresh    ttfab 485.1 ms  answer 1566.1  ok=False  | 'One sec, let me look. You are currently showing a man with a smile at '
+[  4] chat_stretch            ttfab 810.8 ms  answer 811.5  ok=None  | 'A simple stretch for your lower back is the "Cat-Cow" pose. Start on y'
+[  5] chat_spider             ttfab 721.2 ms  answer 666.4  ok=True  | 'A spider has eight legs.'
+[  6] chat_octopus            ttfab 641.0 ms  answer 581.2  ok=None  | 'Octopuses have a highly developed sense of touch, which allows them to'
+[  7] vis_mug        fresh    ttfab 495.2 ms  answer 1411.5  ok=True  | 'Hmm, let me see. The mug in front of the camera is blue.'
+[  8] chat_boil               ttfab 636.1 ms  answer 637.7  ok=True  | 'The boiling point of water is 100 degrees Celsius or 212 degrees Fahre'
+[  9] vis_note       fresh    ttfab 472.9 ms  answer 2153.8  ok=False  | 'Hmm, let me see. The sticky note says "What does the sticky note say?"'
+[ 10] chat_goldfish           ttfab 661.3 ms  answer 603.4  ok=None  | 'How about "Goldie"?'
+[ 11] vis_word       fresh    ttfab 768.5 ms  answer 1057.3  ok=True  | 'Hmm, let me see. The word on the sign is "PIZZA".'
+[ 12] chat_moon               ttfab 686.6 ms  answer 659.8  ok=None  | 'The moon is about 238,855 miles (385,000 kilometers) away from Earth.'
+[ 13] chat_capital            ttfab 2393.1 ms  answer 2375.0  ok=True  | 'The capital of France is Paris.'
+[ 14] vis_mug        settled  ttfab 1260.0 ms  answer 1203.1  ok=True  | 'The mug in front of the camera is blue.'
+[ 15] vis_ball       settled  ttfab 1237.3 ms  answer 1211.9  ok=False  | "The ball you're holding is blue."
+[ 16] vis_number     fresh    ttfab 6712.1 ms  answer 7024.5  ok=True  | 'One sec, let me look. The number on the card is 42.'
+[ 17] vis_number     settled  ttfab 2531.6 ms  answer 2489.8  ok=True  | 'The number on the card is 42.'
+[ 18] chat_pasta              ttfab 3077.2 ms  answer 3020.2  ok=None  | 'Cook your pasta in a pot of boiling water, according to the package in'
+[ 19] chat_romeo              ttfab 7212.3 ms  answer 7143.0  ok=True  | 'The play Romeo and Juliet was written by William Shakespeare.'
+[ 20] vis_note       settled  ttfab 2090.5 ms  answer 2084.8  ok=False  | 'The sticky note says "I can\'t see it."'
+[ 21] vis_word       settled  ttfab 922.8 ms  answer 904.9  ok=True  | 'The sign says "Pizza."'
+[ 22] chat_sky                ttfab 732.7 ms  answer 694.3  ok=None  | "The sky appears blue because the Earth's atmosphere scatters sunlight "
+[ 23] chat_leap               ttfab 1020.1 ms  answer 1013.3  ok=True  | 'There are 366 days in a leap year.'
+[ 24] vis_shape      settled  ttfab 747.3 ms  answer 703.9  ok=False  | "The shape you're showing is a desk with a computer monitor in front of"
+[ 25] chat_leap               ttfab 2235.2 ms  answer 2185.3  ok=True  | 'An elite year has 366 days.'
+[ 26] vis_shape      fresh    ttfab 587.4 ms  answer 544.7  ok=False  | "The shape you're showing is a desk with a computer monitor in front of"
+[ 27] chat_pasta              ttfab 1093.0 ms  answer 1046.9  ok=None  | 'Cook your pasta in a pot of boiling water, according to the package in'
+[ 28] vis_note       settled  ttfab 926.1 ms  answer None  ok=False  | 'The sticky note says "I can\'t see it."'
+[ 29] vis_mug        settled  ttfab 877.5 ms  answer 821.6  ok=True  | 'The mug is blue.'
+[ 30] vis_note       fresh    ttfab 820.1 ms  answer 793.7  ok=False  | 'The sticky note says "I can\'t see it."'
+[ 31] vis_mug        fresh    ttfab 2337.4 ms  answer 2284.7  ok=True  | 'The mug is blue.'
+[ 32] vis_shape      settled  ttfab 841.9 ms  answer 801.4  ok=False  | "The shape you're showing is a desk with a computer monitor in front of"
+[ 33] vis_word       fresh    ttfab 769.9 ms  answer 2473.6  ok=True  | 'Let me take a look. The sign reads "Pizza".'
+[ 34] chat_spider             ttfab 688.8 ms  answer 647.5  ok=True  | 'A spider has eight legs.'
+[ 35] chat_octopus            ttfab 817.7 ms  answer 768.2  ok=None  | 'Octopuses have eight arms and can change colors to blend in with their'
+[ 36] vis_ball       settled  ttfab 627.4 ms  answer 594.9  ok=True  | 'The ball is red.'
+[ 37] chat_stretch            ttfab 2004.6 ms  answer 1978.5  ok=None  | 'A simple stretch you can do for your lower back is the cat and camel s'
+[ 38] chat_goldfish           ttfab 827.0 ms  answer 788.8  ok=None  | 'How about "Goldie"?'
+[ 39] chat_focus              ttfab 1322.2 ms  answer 1304.1  ok=None  | 'A good way to stay focused while studying is to find a quiet and comfo'
+[ 40] chat_romeo              ttfab 3073.7 ms  answer 3057.0  ok=True  | 'The play Romeo and Juliet was written by William Shakespeare.'
+[ 41] chat_moon               ttfab 1015.3 ms  answer 1005.0  ok=None  | 'The moon is about 238,855 miles (385,000 km) away from Earth.'
+[ 42] chat_capital            ttfab 1069.3 ms  answer 1018.3  ok=True  | 'The capital of France is Paris.'
+[ 43] chat_sky                ttfab 2205.5 ms  answer 2183.5  ok=None  | 'The sky appears blue because of Rayleigh scattering. When sunlight ent'
+[ 44] vis_word       settled  ttfab 920.1 ms  answer 885.6  ok=False  | "I'm sorry, but I can't see the sign."
+[ 45] vis_ball       fresh    ttfab 490.3 ms  answer 1762.2  ok=True  | 'One sec, let me look. The ball is red.'
+[ 46] vis_number     settled  ttfab 812.3 ms  answer 760.2  ok=True  | 'The number is 42.'
+[ 47] chat_boil               ttfab 515.5 ms  answer 517.0  ok=True  | 'The boiling point of water is 212°F or 100°C.'
+[ 48] vis_number     fresh    ttfab 912.3 ms  answer 876.4  ok=True  | 'The number is 42.'
+{
+  "turns": 48,
+  "no_reply": 0,
+  "ttfab_client": {
+    "n": 48,
+    "mean": 1362.6,
+    "p50": 834.4,
+    "p90": 2434.7,
+    "p95": 3076.0,
+    "min": 472.9,
+    "max": 7212.3,
+    "under_500ms": 0.083
+  },
+  "ttfab_client_chat": {
+    "n": 24,
+    "mean": 1507.6,
+    "p50": 921.2,
+    "p90": 2869.5,
+    "p95": 3076.7,
+    "min": 515.5,
+    "max": 7212.3,
+    "under_500ms": 0.0
+  },
+  "ttfab_client_visual_settled": {
+    "n": 12,
+    "mean": 1149.6,
+    "p50": 921.4,
+    "p90": 2007.5,
+    "p95": 2289.0,
+    "min": 627.4,
+    "max": 2531.6,
+    "under_500ms": 0.0
+  },
+  "ttfab_client_visual_fresh": {
+    "n": 12,
+    "mean": 1285.6,
+    "p50": 678.0,
+    "p90": 2194.9,
+    "p95": 4306.0,
+    "min": 472.9,
+    "max": 6712.1,
+    "under_500ms": 0.333
+  },
+  "ttfab_server": {
+    "n": 47,
+    "mean": 1335.8,
+    "p50": 801.4,
+    "p90": 2420.9,
+    "p95": 3046.0,
+    "min": 419.1,
+    "max": 7143.0,
+    "under_500ms": 0.085
+  },
+  "answer_audio_visual_fresh": {
+    "n": 12,
+    "mean": 1963.1,
+    "p50": 1587.3,
+    "p90": 2454.7,
+    "p95": 4521.5,
+    "min": 544.7,
+    "max": 7024.5,
+    "under_500ms": 0.0
+  },
+  "acknowledged": 8,
+  "speculation_hit_rate": 0.979,
+  "stage_p50_ms": {
+    "commit_ms": 301.1,
+    "asr_ms": 52.8,
+    "llm_ttft_ms": 451.6,
+    "first_chunk_ms": 61.2,
+    "tts_first_ms": 102.9,
+    "held_for_commit_ms": 0.0,
+    "pipeline_ms": 658.3
+  },
+  "accuracy_chat": 1.0,
+  "accuracy_visual_settled": 0.5,
+  "accuracy_visual_fresh": 0.583,
+  "asr_exact": 0.854,
+  "accuracy_visual": 0.542
+}
+wrote /Users/mahathinakka/Desktop/voice_agent/results/latency_speed.json

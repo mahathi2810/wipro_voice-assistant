@@ -1,0 +1,10 @@
+# Runtime - versions the benchmarks in results/ were produced with (Python 3.11, macOS arm64).
+fastapi==0.167.0
+uvicorn[standard]==0.56.0
+numpy==2.4.6
+onnxruntime==1.32.0
+sherpa-onnx==2.0.4
+piper-tts==1.9.0
+pillow==13.0.0
+httpx==0.29.0
+anthropic==2.20.0

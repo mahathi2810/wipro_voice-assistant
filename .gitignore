@@ -1,0 +1,23 @@
+# environments & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# downloaded models (scripts/download_models.py fetches them, ~400 MB)
+models/
+
+# per-session metrics and server logs written while running
+runs/
+results/*.server.log
+demo/_frames/
+
+# local secrets
+.env
+
+# kept locally, not published
+demo/
+report/
+docs/
+report.zip

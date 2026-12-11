@@ -1,0 +1,5 @@
+# Tests, benchmarks, charts and the simulated demo video (ffmpeg comes from the OS).
+pytest==9.2.0
+pytest-asyncio==1.5.0
+websockets==17.4
+matplotlib==3.11.2

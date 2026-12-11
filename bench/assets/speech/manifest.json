@@ -1,0 +1,256 @@
+[
+  {
+    "id": "chat_capital",
+    "text": "What is the capital of France?",
+    "kind": "chat",
+    "expect": [
+      "paris"
+    ],
+    "file": "chat_capital.wav",
+    "voice": "Samantha",
+    "duration_ms": 1600.0
+  },
+  {
+    "id": "chat_leap",
+    "text": "How many days are there in a leap year?",
+    "kind": "chat",
+    "expect": [
+      "366"
+    ],
+    "file": "chat_leap.wav",
+    "voice": "Daniel",
+    "duration_ms": 1930.0
+  },
+  {
+    "id": "chat_octopus",
+    "text": "Tell me a fun fact about octopuses.",
+    "kind": "chat",
+    "file": "chat_octopus.wav",
+    "voice": "Karen",
+    "duration_ms": 2220.0
+  },
+  {
+    "id": "chat_goldfish",
+    "text": "Can you suggest a name for my new goldfish?",
+    "kind": "chat",
+    "file": "chat_goldfish.wav",
+    "voice": "Moira",
+    "duration_ms": 2610.0
+  },
+  {
+    "id": "chat_focus",
+    "text": "What's a good way to stay focused while studying?",
+    "kind": "chat",
+    "file": "chat_focus.wav",
+    "voice": "Rishi",
+    "duration_ms": 2810.0
+  },
+  {
+    "id": "chat_romeo",
+    "text": "Who wrote the play Romeo and Juliet?",
+    "kind": "chat",
+    "expect": [
+      "shakespeare"
+    ],
+    "file": "chat_romeo.wav",
+    "voice": "Tara",
+    "duration_ms": 1850.0
+  },
+  {
+    "id": "chat_boil",
+    "text": "What is the boiling point of water in Fahrenheit?",
+    "kind": "chat",
+    "expect": [
+      "212"
+    ],
+    "file": "chat_boil.wav",
+    "voice": "Reed (English (US))",
+    "duration_ms": 2710.0
+  },
+  {
+    "id": "chat_pasta",
+    "text": "Give me a quick tip for cooking pasta.",
+    "kind": "chat",
+    "file": "chat_pasta.wav",
+    "voice": "Flo (English (US))",
+    "duration_ms": 2390.0
+  },
+  {
+    "id": "chat_moon",
+    "text": "How far away is the moon?",
+    "kind": "chat",
+    "file": "chat_moon.wav",
+    "voice": "Samantha",
+    "duration_ms": 1310.0
+  },
+  {
+    "id": "chat_sky",
+    "text": "Why is the sky blue?",
+    "kind": "chat",
+    "file": "chat_sky.wav",
+    "voice": "Daniel",
+    "duration_ms": 1290.0
+  },
+  {
+    "id": "chat_stretch",
+    "text": "Recommend a simple stretch for my lower back.",
+    "kind": "chat",
+    "file": "chat_stretch.wav",
+    "voice": "Karen",
+    "duration_ms": 2390.0
+  },
+  {
+    "id": "chat_spider",
+    "text": "How many legs does a spider have?",
+    "kind": "chat",
+    "expect": [
+      "eight",
+      "8"
+    ],
+    "file": "chat_spider.wav",
+    "voice": "Moira",
+    "duration_ms": 2030.0
+  },
+  {
+    "id": "vis_ball",
+    "text": "What color is the ball I'm holding?",
+    "kind": "visual",
+    "scene": "red_ball",
+    "expect": [
+      "red"
+    ],
+    "file": "vis_ball.wav",
+    "voice": "Rishi",
+    "duration_ms": 1980.0
+  },
+  {
+    "id": "vis_number",
+    "text": "What number is written on this card?",
+    "kind": "visual",
+    "scene": "card_42",
+    "expect": [
+      "42",
+      "forty-two",
+      "forty two"
+    ],
+    "file": "vis_number.wav",
+    "voice": "Karen",
+    "duration_ms": 1740.0
+  },
+  {
+    "id": "vis_word",
+    "text": "Can you read the word on the sign I'm showing you?",
+    "kind": "visual",
+    "scene": "sign_pizza",
+    "expect": [
+      "pizza"
+    ],
+    "file": "vis_word.wav",
+    "voice": "Reed (English (US))",
+    "duration_ms": 2530.0
+  },
+  {
+    "id": "vis_shape",
+    "text": "What shape am I showing you right now?",
+    "kind": "visual",
+    "scene": "green_triangle",
+    "expect": [
+      "triangle"
+    ],
+    "file": "vis_shape.wav",
+    "voice": "Flo (English (US))",
+    "duration_ms": 2050.0
+  },
+  {
+    "id": "vis_mug",
+    "text": "What color is the mug in front of the camera?",
+    "kind": "visual",
+    "scene": "blue_mug",
+    "expect": [
+      "blue"
+    ],
+    "file": "vis_mug.wav",
+    "voice": "Samantha",
+    "duration_ms": 2160.0
+  },
+  {
+    "id": "vis_note",
+    "text": "What does the sticky note say?",
+    "kind": "visual",
+    "scene": "note_call_mom",
+    "expect": [
+      "call mom",
+      "mom"
+    ],
+    "file": "vis_note.wav",
+    "voice": "Daniel",
+    "duration_ms": 1710.0
+  },
+  {
+    "id": "ctx_ball",
+    "text": "What color was the ball I showed you earlier?",
+    "kind": "context",
+    "expect": [
+      "red"
+    ],
+    "file": "ctx_ball.wav",
+    "voice": "Karen",
+    "duration_ms": 2100.0
+  },
+  {
+    "id": "long_dragon",
+    "text": "Tell me a long story about a dragon who loves to bake bread.",
+    "kind": "long",
+    "file": "long_dragon.wav",
+    "voice": "Moira",
+    "duration_ms": 3300.0
+  },
+  {
+    "id": "long_planes",
+    "text": "Explain in detail how airplanes stay up in the air.",
+    "kind": "long",
+    "file": "long_planes.wav",
+    "voice": "Rishi",
+    "duration_ms": 3370.0
+  },
+  {
+    "id": "long_rome",
+    "text": "Describe the history of ancient Rome in detail.",
+    "kind": "long",
+    "file": "long_rome.wav",
+    "voice": "Tara",
+    "duration_ms": 1080.0
+  },
+  {
+    "id": "barge_stop",
+    "text": "Wait, stop.",
+    "kind": "barge",
+    "file": "barge_stop.wav",
+    "voice": "Reed (English (US))",
+    "duration_ms": 1070.0
+  },
+  {
+    "id": "barge_hold",
+    "text": "Hold on a second.",
+    "kind": "barge",
+    "file": "barge_hold.wav",
+    "voice": "Flo (English (US))",
+    "duration_ms": 1200.0
+  },
+  {
+    "id": "barge_never",
+    "text": "Actually, never mind.",
+    "kind": "barge",
+    "file": "barge_never.wav",
+    "voice": "Samantha",
+    "duration_ms": 1560.0
+  },
+  {
+    "id": "barge_else",
+    "text": "Sorry, can I ask something else?",
+    "kind": "barge",
+    "file": "barge_else.wav",
+    "voice": "Daniel",
+    "duration_ms": 2400.0
+  }
+]
